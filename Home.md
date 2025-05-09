@@ -5,3 +5,5 @@ This is meant to hold For Lost Time's locations, characters, and important items
 There's to-do list pages in mind for places [hyperlink goes attached to that], characters [hyperlink goes attached to that], and other things like important items [hyperlink etc] or setting concepts [hyperlink].
 
 I'm learning as I go how to format any and all of this.
+
+The 'front page' to-do list, besides the above in brackets, is to figure out how sidebars work here.
