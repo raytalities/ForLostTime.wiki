@@ -2,7 +2,7 @@ This is meant to hold For Lost Time's locations, characters, and important items
 
 [snappy synopsis sits so]
 
-There's to-do list pages in mind for places [hyperlink goes attached to that], characters [hyperlink goes attached to that], and other things like important items [hyperlink etc] or setting concepts [hyperlink].
+There's to-do list pages in mind for [places](https://github.com/raytalities/ForLostTime/wiki/Locations), characters [hyperlink goes attached to that], and other things like important items [hyperlink etc] or setting concepts [hyperlink].
 
 I'm learning as I go how to format any and all of this.
 
