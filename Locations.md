@@ -1,8 +1,10 @@
 For now, this is more of a to-do list.
 
+- (Learn wiki formatting overall to make this look good)
+- Figure out how to anchor pages as subpages to others, nesting in the sidebar
+
 Pages to create and fill out:
-- (Learn wiki formatting so this can nest and index neatly, and get links filled in as I can cross out bits done)
-  - Place Village
+  - [Place Village](https://github.com/raytalities/ForLostTime/wiki/Place-Village)
   - Millford
     - Ossific Restwoods
     - Road to Thaime
